@@ -1,0 +1,13 @@
+{
+  "name": "stock-scenario-projections",
+  "owner": {
+    "name": "WeekTropeSix"
+  },
+  "plugins": [
+    {
+      "name": "scenario-projections",
+      "source": "./scenario-projections",
+      "description": "Bull/Base/Bear share price scenario projections from growth-rate and P/E assumptions."
+    }
+  ]
+}

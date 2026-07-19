@@ -1,0 +1,5 @@
+{
+  "name": "scenario-projections",
+  "description": "Bull/Base/Bear share price scenario projections from growth-rate and P/E assumptions — forward EPS x exit-multiple modeling, verified against a reference case.",
+  "version": "0.1.0"
+}
